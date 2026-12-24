@@ -2,7 +2,7 @@
 
 <p align="center">
   <a href="https://github.com/AryanCalix/nerota-app/releases/latest/download/nerota.apk"><img src="images/button.png" width="300" alt="Unduh untuk Android"></a><br>
-  <sub>Versi 0.1.1, 56 MB. Untuk Android 7 ke atas. Gratis, tanpa iklan.</sub>
+  <sub>Untuk Android 7 ke atas. Gratis, tanpa iklan.</sub>
 </p>
 
 

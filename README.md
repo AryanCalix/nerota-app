@@ -5,7 +5,11 @@
   <sub>Versi 0.1.1, 56 MB. Untuk Android 7 ke atas. Gratis, tanpa iklan.</sub>
 </p>
 
-<!-- video: seret nerota-showcase-9.5mb.mp4 ke sini di halaman edit GitHub, lalu hapus baris ini -->
+
+
+https://github.com/user-attachments/assets/42604e0c-b940-438f-9d10-c638ec8f7c2c
+
+
 
 ## Cara pasang
 
